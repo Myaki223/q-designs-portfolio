@@ -2,6 +2,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import ResponsiveImage from './ResponsiveImage.jsx'
 import Lightbox from './Lightbox.jsx'
+import { FiArrowUpRight } from 'react-icons/fi'
+import HudButton from './ui/HudButton.jsx'
 import HudCorners from './ui/HudCorners.jsx'
 
 // `sizes` hints per layout so the browser picks a sensible derivative.
@@ -14,6 +16,7 @@ const layoutSizes = {
   trio: '(min-width: 640px) 400px, 100vw',
   masonry: '(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw',
   grid: '(min-width: 1024px) 300px, (min-width: 640px) 33vw, 50vw',
+  phone: '320px',
 }
 
 const layoutClasses = {
@@ -25,6 +28,8 @@ const layoutClasses = {
   trio: 'grid gap-6 sm:grid-cols-3',
   masonry: 'columns-1 gap-6 sm:columns-2 lg:columns-3 [&>figure]:mb-6 [&>figure]:break-inside-avoid',
   grid: 'grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4',
+  // A single phone-width screenshot, kept narrow so it isn't blown up.
+  phone: 'grid max-w-[20rem] gap-6',
 }
 
 const focusableSelector =
@@ -149,6 +154,17 @@ function Details({ project }) {
         </ul>
       </div>
       <dl className="grid content-start gap-6 border-[var(--hud-line)] lg:border-l lg:pl-10">
+        {project.liveUrl && (
+          <div>
+            <dt className="eyebrow">Live site</dt>
+            <dd className="mt-2">
+              <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="hud-link break-all text-ink">
+                {project.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </dd>
+          </div>
+        )}
         {facts.map(([label, value]) => (
           <div key={label}>
             <dt className="eyebrow">{label}</dt>
@@ -272,6 +288,19 @@ function ProjectDialog({ project, nextProject, onClose, onNavigate }) {
               {project.title}
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-copy">{project.summary}</p>
+            {project.liveUrl && (
+              <HudButton
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                variant="primary"
+                className="mt-8"
+              >
+                Visit live site
+                <FiArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                <span className="sr-only"> (opens in a new tab)</span>
+              </HudButton>
+            )}
           </header>
 
           <div className="mt-10">

@@ -91,7 +91,7 @@ function Tools() {
     >
       <div className="relative mx-auto max-w-6xl">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading id="tools-title" index="03" label="Toolkit">
+          <SectionHeading id="tools-title" index="04" label="Toolkit">
             Tools
           </SectionHeading>
           <ul className="flex flex-wrap gap-2">

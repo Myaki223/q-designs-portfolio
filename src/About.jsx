@@ -48,7 +48,7 @@ function About() {
           transition={{ duration: 0.5, ease: 'easeOut' }}
         >
           <HudCorners />
-          <SectionHeading id="about-title" index="04" label="About Q Designs" size="sm">
+          <SectionHeading id="about-title" index="05" label="About Q Designs" size="sm">
             A creative space for bold visuals, clean layouts, and{' '}
             <span className="editorial-accent font-normal">useful digital design.</span>
           </SectionHeading>

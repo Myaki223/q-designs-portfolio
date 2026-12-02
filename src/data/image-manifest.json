@@ -786,5 +786,177 @@
     "/images/optimized/revere-estates/social-post-1600.webp"
    ]
   ]
+ },
+ "web/crayfish-hero": {
+  "width": 2880,
+  "height": 1800,
+  "files": [
+   [
+    800,
+    "/images/optimized/web/crayfish-hero-800.webp"
+   ],
+   [
+    1600,
+    "/images/optimized/web/crayfish-hero-1600.webp"
+   ],
+   [
+    2400,
+    "/images/optimized/web/crayfish-hero-2400.webp"
+   ]
+  ]
+ },
+ "web/crayfish-offer": {
+  "width": 2880,
+  "height": 1800,
+  "files": [
+   [
+    800,
+    "/images/optimized/web/crayfish-offer-800.webp"
+   ],
+   [
+    1600,
+    "/images/optimized/web/crayfish-offer-1600.webp"
+   ],
+   [
+    2400,
+    "/images/optimized/web/crayfish-offer-2400.webp"
+   ]
+  ]
+ },
+ "web/crayfish-farm": {
+  "width": 2880,
+  "height": 1800,
+  "files": [
+   [
+    800,
+    "/images/optimized/web/crayfish-farm-800.webp"
+   ],
+   [
+    1600,
+    "/images/optimized/web/crayfish-farm-1600.webp"
+   ],
+   [
+    2400,
+    "/images/optimized/web/crayfish-farm-2400.webp"
+   ]
+  ]
+ },
+ "web/crayfish-gallery": {
+  "width": 2880,
+  "height": 1800,
+  "files": [
+   [
+    800,
+    "/images/optimized/web/crayfish-gallery-800.webp"
+   ],
+   [
+    1600,
+    "/images/optimized/web/crayfish-gallery-1600.webp"
+   ],
+   [
+    2400,
+    "/images/optimized/web/crayfish-gallery-2400.webp"
+   ]
+  ]
+ },
+ "web/josh-hero": {
+  "width": 2880,
+  "height": 1800,
+  "files": [
+   [
+    800,
+    "/images/optimized/web/josh-hero-800.webp"
+   ],
+   [
+    1600,
+    "/images/optimized/web/josh-hero-1600.webp"
+   ],
+   [
+    2400,
+    "/images/optimized/web/josh-hero-2400.webp"
+   ]
+  ]
+ },
+ "web/josh-projects": {
+  "width": 2880,
+  "height": 1800,
+  "files": [
+   [
+    800,
+    "/images/optimized/web/josh-projects-800.webp"
+   ],
+   [
+    1600,
+    "/images/optimized/web/josh-projects-1600.webp"
+   ],
+   [
+    2400,
+    "/images/optimized/web/josh-projects-2400.webp"
+   ]
+  ]
+ },
+ "web/josh-about": {
+  "width": 2880,
+  "height": 1800,
+  "files": [
+   [
+    800,
+    "/images/optimized/web/josh-about-800.webp"
+   ],
+   [
+    1600,
+    "/images/optimized/web/josh-about-1600.webp"
+   ],
+   [
+    2400,
+    "/images/optimized/web/josh-about-2400.webp"
+   ]
+  ]
+ },
+ "web/josh-skills": {
+  "width": 2880,
+  "height": 1800,
+  "files": [
+   [
+    800,
+    "/images/optimized/web/josh-skills-800.webp"
+   ],
+   [
+    1600,
+    "/images/optimized/web/josh-skills-1600.webp"
+   ],
+   [
+    2400,
+    "/images/optimized/web/josh-skills-2400.webp"
+   ]
+  ]
+ },
+ "web/crayfish-mobile": {
+  "width": 780,
+  "height": 1688,
+  "files": [
+   [
+    480,
+    "/images/optimized/web/crayfish-mobile-480.webp"
+   ],
+   [
+    780,
+    "/images/optimized/web/crayfish-mobile-780.webp"
+   ]
+  ]
+ },
+ "web/josh-mobile": {
+  "width": 780,
+  "height": 1688,
+  "files": [
+   [
+    480,
+    "/images/optimized/web/josh-mobile-480.webp"
+   ],
+   [
+    780,
+    "/images/optimized/web/josh-mobile-780.webp"
+   ]
+  ]
  }
 }

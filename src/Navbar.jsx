@@ -4,6 +4,7 @@ import { getImage } from './utils/images.js'
 
 const links = [
   { label: 'Work', id: 'work' },
+  { label: 'Websites', id: 'websites' },
   { label: 'Services', id: 'services' },
   { label: 'Tools', id: 'tools' },
   { label: 'About', id: 'about' },

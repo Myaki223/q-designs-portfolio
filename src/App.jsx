@@ -8,12 +8,13 @@ import RevealOnScroll from './components/ui/RevealOnScroll.jsx'
 import HudIntro, { shouldPlayIntro } from './components/HudIntro.jsx'
 
 const ProjectDialog = lazy(() => import('./components/ProjectDialog.jsx'))
-import { getProject, projects } from './data/projects.js'
+import { getProject, groupOf } from './data/projects.js'
 import Footer from './Footer.jsx'
 import Hero from './Hero.jsx'
 import Navbar from './Navbar.jsx'
 import Services from './Services.jsx'
 import Tools from './Tools.jsx'
+import Websites from './Websites.jsx'
 import Work from './Work.jsx'
 
 // Case studies are addressed as #work/<slug>, so each one has a shareable URL
@@ -60,7 +61,7 @@ function App() {
     if (previous) {
       lastSlug.current = null
       document
-        .querySelector(`#work a[href="#work/${previous}"]`)
+        .querySelector(`#work a[href="#work/${previous}"], #websites a[href="#work/${previous}"]`)
         ?.focus({ preventScroll: false })
     }
   }, [slug])
@@ -70,7 +71,8 @@ function App() {
       openedInPage.current = false
       window.history.back()
     } else {
-      window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#work`)
+      const section = lastSlug.current ? groupOf(getProject(lastSlug.current)).section : 'work'
+      window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#${section}`)
       setSlug(null)
     }
   }, [])
@@ -83,8 +85,10 @@ function App() {
 
   // A deep-linked case study opens once the intro has finished.
   const project = slug && !introActive ? getProject(slug) : null
-  const index = project ? projects.indexOf(project) : -1
-  const nextProject = project ? projects[(index + 1) % projects.length] : null
+  // "Next project" stays within the project's own section.
+  const group = project ? groupOf(project).projects : []
+  const index = project ? group.indexOf(project) : -1
+  const nextProject = project ? group[(index + 1) % group.length] : null
 
   return (
     <>
@@ -107,6 +111,9 @@ function App() {
           <Hero ready={!introActive} />
           <RevealOnScroll>
             <Work paused={introActive || Boolean(project)} />
+          </RevealOnScroll>
+          <RevealOnScroll delay={0.04}>
+            <Websites />
           </RevealOnScroll>
           <RevealOnScroll delay={0.04}>
             <Services />

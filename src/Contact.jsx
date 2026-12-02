@@ -68,7 +68,7 @@ function Contact() {
       </div>
 
       <div className="relative mx-auto max-w-5xl text-center">
-        <SectionHeading id="contact-title" index="05" label="Let’s create" align="center">
+        <SectionHeading id="contact-title" index="06" label="Let’s create" align="center">
           <span className="block text-[clamp(2.4rem,6vw,4.75rem)] leading-[1.05]">
             Got a design idea? Let&apos;s make it{' '}
             <span className="editorial-accent font-normal">visually unforgettable.</span>

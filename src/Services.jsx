@@ -102,7 +102,7 @@ function Services() {
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-[42rem] w-[42rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/[0.06] blur-3xl" aria-hidden="true" />
 
       <div className="relative mx-auto max-w-6xl">
-        <SectionHeading id="services-title" index="02" label="Capabilities">
+        <SectionHeading id="services-title" index="03" label="Capabilities">
           Design <span className="editorial-accent font-normal">Focus</span>
         </SectionHeading>
 

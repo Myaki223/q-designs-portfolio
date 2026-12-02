@@ -7,7 +7,9 @@ import HudButton from './components/ui/HudButton.jsx'
 import HudCorners from './components/ui/HudCorners.jsx'
 import SectionHeading from './components/ui/SectionHeading.jsx'
 import SpotlightBackground from './components/SpotlightBackground.jsx'
-import { projects } from './data/projects.js'
+// Websites have their own section (src/Websites.jsx), so the carousel only
+// holds the other projects.
+import { workProjects as projects } from './data/projects.js'
 import { getImage } from './utils/images.js'
 
 const AUTOPLAY_MS = 3800

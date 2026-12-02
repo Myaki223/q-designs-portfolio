@@ -30,6 +30,10 @@ window.__enc = { done: 0, total: 0, errors: [], manifest: {}, finished: false }
     ['driven/offroad', P + 'mockup/mockup-7.png', null, big, 0.84],
     ['driven/nail', P + 'mockup/mockup-3.png', null, big, 0.84],
     ...[2, 3, 4, 5, 7].map((n) => [`jci/board-${n}`, `${P}bid/bid-${n}.png`, null, [640, 1200, 2048], 0.86]),
+    // Website screenshots (desktop 1440×900 and mobile 390×844, captured at 2x)
+    ...['crayfish-hero', 'crayfish-offer', 'crayfish-farm', 'crayfish-gallery', 'josh-hero', 'josh-projects', 'josh-about', 'josh-skills']
+      .map((n) => [`web/${n}`, `${P}websites/${n}.png`, null, [800, 1600, 2400], 0.84]),
+    ...['crayfish-mobile', 'josh-mobile'].map((n) => [`web/${n}`, `${P}websites/${n}.png`, null, [480, 780], 0.86]),
     ['site/portrait', '/images/qrishun-hero.png', null, [480, 800, 1200], 0.86],
     ['site/logo', '/images/qf-design-logo.png', null, [160, 320], 0.9],
   ]

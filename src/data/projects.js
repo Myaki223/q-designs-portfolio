@@ -494,6 +494,142 @@ const projectList = [
       },
     ],
   },
+  {
+    slug: 'crayfish-zamboanga',
+    title: 'Crayfish Zamboanga',
+    type: 'Website design',
+    category: 'web',
+    liveUrl: 'https://crayfish-zamboanga-website.vercel.app/',
+    summary:
+      'A one-page website for an Australian Red Claw crayfish hatchery farm in Zamboanga City, built around underwater imagery and inquiries by message.',
+    overview:
+      'A responsive one-page website for Crayfish Zamboanga, a hatchery farm for Australian Red Claw crayfish in Brgy. Talon-Talon, Zamboanga City. It introduces the crayfish, the farm and its association, care and habitat questions, a farm gallery, and FAQs, and sends every inquiry to the farm’s Facebook page.',
+    deliverables: ['Responsive one-page website', 'Desktop and mobile layouts'],
+    designNotes: [
+      'The page opens on a full-bleed crayfish image under a deep blue overlay, with the second half of the headline “Discover Life Beneath the Surface.” set in aqua.',
+      'Sections alternate between deep navy and white, and a small wave mark sits beside every section label.',
+      'No prices or stock are listed; each section ends with a prompt to message the farm on Facebook.',
+      'Every image carries an “Illustration” tag, and the gallery notes that the images are concepts, not photographs of the farm.',
+    ],
+    cover: {
+      image: 'web/crayfish-hero',
+      alt: 'Crayfish Zamboanga homepage: the headline “Discover Life Beneath the Surface.” over a close-up of a blue crayfish on a rock in clear water',
+      position: '30% 50%',
+    },
+    sections: [
+      {
+        title: 'Homepage',
+        layout: 'hero',
+        items: [
+          {
+            image: 'web/crayfish-hero',
+            alt: 'Crayfish Zamboanga homepage on desktop: badge logo, navigation, a Message Us button, and the headline “Discover Life Beneath the Surface.” over a blue crayfish on a rock',
+            caption: 'The opening screen on desktop.',
+          },
+        ],
+      },
+      {
+        title: 'Page sections',
+        layout: 'stack',
+        items: [
+          {
+            image: 'web/crayfish-offer',
+            alt: 'Our Crayfish section: the headline “Meet the Australian Red Claw.” on deep blue, with a photo-style illustration of a Red Claw crayfish in a tray and an “Ask about availability” link',
+            caption: 'Our Crayfish — the species, and a prompt to ask about availability.',
+          },
+          {
+            image: 'web/crayfish-farm',
+            alt: 'Our Farm section: a white card with the headline “A Red Claw hatchery in Talon-Talon.” over an illustration of blue-lined farm ponds, and the association’s goals listed below',
+            caption: 'Our Farm — the hatchery and what the association stands for.',
+          },
+          {
+            image: 'web/crayfish-gallery',
+            alt: 'Farm gallery section titled “Life at the farm.” with four rounded image tiles: a crayfish close-up, the hatchery ponds, a harvest net, and juvenile crayfish',
+            caption: 'Farm gallery — a tiled layout of illustrated scenes.',
+          },
+        ],
+      },
+      {
+        title: 'On mobile',
+        layout: 'phone',
+        items: [
+          {
+            image: 'web/crayfish-mobile',
+            alt: 'Crayfish Zamboanga homepage on a phone, with a menu button, the stacked headline, and full-width Explore and Message buttons',
+            caption: 'The opening screen on a phone.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'josh-valdez',
+    title: 'Josh Valdez',
+    type: 'Website design',
+    category: 'web',
+    liveUrl: 'https://josh-valdez-portfolio.vercel.app/',
+    summary:
+      'A personal portfolio website for a virtual bookkeeper, laid out like a printed book in four chapters.',
+    overview:
+      'A responsive portfolio website for Francis Josh L. Valdez, a virtual bookkeeper and Certified QuickBooks Online ProAdvisor. Four numbered chapters — Selected Projects, About & Process, Skills & Tools, and Contact — present sample financial statements, his process and experience, the tools he uses, and ways to get in touch.',
+    deliverables: ['Responsive portfolio website', 'Desktop and mobile layouts'],
+    designNotes: [
+      'A warm off-white page, serif type throughout, and a deep green accent give the site the feel of an editorial book.',
+      'The hero sets “BOOKKEEPER” across the full width, with the cut-out portrait placed over the lettering.',
+      'Each chapter opens with a roman numeral and a running header such as “Selected Projects · 01 / 04”, like the pages of a book.',
+      'Sample reports are shown as paper documents, with a note that the company and figures are fictional.',
+    ],
+    cover: {
+      image: 'web/josh-hero',
+      alt: 'Josh Valdez portfolio homepage: the word “BOOKKEEPER” in large serif capitals behind a portrait in a dark suit',
+      position: '50% 40%',
+    },
+    sections: [
+      {
+        title: 'Homepage',
+        layout: 'hero',
+        items: [
+          {
+            image: 'web/josh-hero',
+            alt: 'Josh Valdez homepage on desktop: “BOOKKEEPER” in large serif capitals behind a portrait, with “Accurate, organized, audit-ready books.”, two buttons, and his current role and certification',
+            caption: 'The opening screen on desktop.',
+          },
+        ],
+      },
+      {
+        title: 'Chapters',
+        layout: 'stack',
+        items: [
+          {
+            image: 'web/josh-projects',
+            alt: 'Chapter I, Selected Projects: a quarter-end close sample with a trial balance, profit and loss, and balance sheet shown as paper documents',
+            caption: 'Chapter I — Selected Projects, presented as sample statements.',
+          },
+          {
+            image: 'web/josh-about',
+            alt: 'Chapter II, About & Process: “Hi, I’m Josh.” with a short bio, an arched photo, and a three-step process — Record, Reconcile, Report',
+            caption: 'Chapter II — About & Process.',
+          },
+          {
+            image: 'web/josh-skills',
+            alt: 'Chapter III, Skills & Tools: three service lists beside a grid of tools such as QuickBooks Online, Excel, and Google Workspace',
+            caption: 'Chapter III — Skills & Tools.',
+          },
+        ],
+      },
+      {
+        title: 'On mobile',
+        layout: 'phone',
+        items: [
+          {
+            image: 'web/josh-mobile',
+            alt: 'Josh Valdez homepage on a phone, with a Contents menu button, the “BOOKKEEPER” title over the portrait, and the buttons stacked below',
+            caption: 'The opening screen on a phone.',
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 // Display order, grouped by kind of work: packaging, digital, institutional,
@@ -508,8 +644,22 @@ const order = [
   'pilar-college',
   'driven-motorworks',
   'jci-zamboanga',
+  // Websites (category: 'web') have their own section, not the carousel.
+  'crayfish-zamboanga',
+  'josh-valdez',
 ]
 
 export const projects = order.map((slug) => projectList.find((item) => item.slug === slug))
 
 export const getProject = (slug) => projects.find((project) => project.slug === slug)
+
+// Selected Works carousel vs. the Websites section.
+export const workProjects = projects.filter((project) => project.category !== 'web')
+export const webProjects = projects.filter((project) => project.category === 'web')
+
+// The projects a case study steps through with "Next project", and the
+// section it returns to.
+export const groupOf = (project) =>
+  project.category === 'web'
+    ? { projects: webProjects, section: 'websites' }
+    : { projects: workProjects, section: 'work' }
